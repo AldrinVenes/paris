@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Paris, 8 a 13 de dezembro</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🗼%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F2F4F1; --card:#FFFFFF; --ink:#1B2433; --muted:#5B6575; --line:#D5DBD6;
+  --enamel:#17306B; --accent:#4F7FD8;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--paper:#10151F; --card:#18202D; --ink:#E8ECF2; --muted:#9AA6B8; --line:#2A3446; --enamel:#1F3F8F}
+}
+:root[data-theme="dark"]{--paper:#10151F; --card:#18202D; --ink:#E8ECF2; --muted:#9AA6B8; --line:#2A3446; --enamel:#1F3F8F}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 90px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0; background:var(--paper); color:var(--ink); font-family:"Barlow",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; font-size:17px; line-height:1.5; -webkit-text-size-adjust:100%}
+.wrap{max-width:560px; margin:0 auto; padding:0 16px}
+.f{font-family:"Barlow Semi Condensed","Barlow",sans-serif}
+
+.sign{background:var(--enamel); color:#fff; padding:22px 0 20px}
+.plate{border:3px solid #fff; border-radius:10px; padding:14px 18px; display:flex; align-items:baseline; justify-content:space-between; gap:12px; flex-wrap:wrap}
+.plate a{color:inherit; text-decoration:none}
+.plate h1{margin:0; font-weight:700; font-size:44px; line-height:1; letter-spacing:.01em}
+.plate p{margin:0; font-size:16px; font-weight:500; opacity:.92}
+
+nav{position:sticky; top:0; z-index:10; background:var(--paper); padding:calc(env(safe-area-inset-top,0px) + 8px) 0 12px; border-bottom:1px solid var(--line)}
+.menu{display:flex; gap:6px; align-items:center; overflow-x:auto; padding:2px 16px 4px; scrollbar-width:none}
+.menu::-webkit-scrollbar{display:none}
+.mi{flex:0 0 auto; text-decoration:none; color:var(--muted); font-size:14px; font-weight:500; text-align:center; width:64px; padding:4px 0}
+.mi .dot{width:56px; border-radius:19px; font-size:18px}
+.dot{display:flex; align-items:center; justify-content:center; width:38px; height:38px; margin:0 auto 4px; border-radius:50%; background:var(--c); color:var(--o); font-family:"Barlow Semi Condensed","Barlow",sans-serif; font-weight:700; font-size:20px; outline:3px solid transparent; outline-offset:2px}
+.mi[aria-current="page"]{color:var(--ink); font-weight:700}
+.mi[aria-current="page"] .dot{outline-color:var(--ink)}
+.pill{flex:0 0 auto; text-decoration:none; background:var(--enamel); color:#fff; font-weight:600; font-size:15px; padding:11px 14px; border-radius:8px; outline:3px solid transparent; outline-offset:2px; white-space:nowrap}
+.pill[aria-current="page"]{outline-color:var(--ink)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--ink); outline-offset:2px; border-radius:8px}
+
+main.wrap{padding:40px 16px 8px}
+h2.t{margin:0 0 14px; font-size:26px; line-height:1.15}
+.intro{margin:0 0 18px; color:var(--muted); max-width:62ch}
+.cl{display:flex; gap:14px; align-items:center; text-decoration:none; color:var(--ink); background:var(--card); border:1px solid var(--line); border-left:8px solid var(--c); border-radius:12px; padding:12px 14px; margin-bottom:10px; min-height:64px}
+.cl .dot{margin:0; flex:0 0 auto; width:44px; height:44px; font-size:22px}
+.cl small{display:block; color:var(--muted); font-size:14px; font-weight:500}
+.cl b{display:block; font-size:18px; line-height:1.25}
+.cl .sub{display:block; color:var(--muted); font-size:15px; line-height:1.35; margin-top:2px}
+h3.sec{margin:26px 0 10px; font-size:22px}
+
+.head{display:flex; gap:14px; align-items:center; margin-bottom:18px}
+.head .dot{margin:0; flex:0 0 auto; width:48px; height:48px; font-size:26px}
+.head h2{margin:0; font-size:26px; line-height:1.15}
+.head small{display:block; color:var(--muted); font-size:15px; font-weight:500}
+.stops{list-style:none; margin:0; padding:0; position:relative}
+.stops::before{content:""; position:absolute; left:11px; top:14px; bottom:14px; width:6px; border-radius:3px; background:var(--accent)}
+.stop{position:relative; padding:0 0 18px 44px}
+.stop:last-child{padding-bottom:0}
+.pin{position:absolute; left:3px; top:12px; width:22px; height:22px; border-radius:50%; background:var(--card); border:5px solid var(--accent)}
+.grp{margin:4px 0 10px 44px; font-weight:700; font-size:18px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 14px}
+.when{font-size:15px; font-weight:600; color:var(--muted); margin:0 0 2px}
+.card h3{margin:0 0 4px; font-size:19px; line-height:1.25; font-weight:700}
+.card p{margin:0 0 8px; max-width:62ch}
+.row{display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap}
+.lk{color:var(--ink); font-weight:600; font-size:15px; text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:3px; text-decoration-color:var(--accent); min-height:44px; display:inline-flex; align-items:center}
+.check{display:inline-flex; align-items:center; gap:8px; min-height:44px; font-size:15px; font-weight:600; cursor:pointer}
+.check:focus-within{outline:3px solid var(--ink); outline-offset:2px; border-radius:6px}
+.check input{width:22px; height:22px; accent-color:var(--enamel); margin:0}
+.tr{font-size:15px; color:var(--muted); border-left:3px solid var(--accent); padding-left:8px}
+.done .card{opacity:.6}
+.done h3{text-decoration:line-through}
+.list{list-style:none; margin:0 0 6px; padding:0}
+.list li{margin-bottom:10px}
+.pn{display:flex; gap:10px; margin-top:26px}
+.pn a{flex:1; text-align:center; text-decoration:none; background:var(--enamel); color:#fff; font-weight:600; padding:13px 10px; border-radius:8px; min-height:48px}
+.pn a.off{visibility:hidden}
+
+details{background:var(--card); border:1px solid var(--line); border-radius:12px; margin-bottom:8px}
+summary{list-style:none; cursor:pointer; padding:12px 14px; font-weight:600; min-height:48px; display:flex; align-items:center; justify-content:space-between; gap:10px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+"; font-size:24px; font-weight:500; color:var(--muted); line-height:1}
+details[open] summary::after{content:"−"}
+details p{margin:0; padding:0 14px 14px; max-width:62ch}
+details ul,details ol{margin:0; padding:0 14px 14px 34px; max-width:62ch}
+details li{margin-bottom:6px}
+.tw{overflow-x:auto; padding:0 14px 14px}
+table{width:100%; border-collapse:collapse; font-size:16px}
+th,td{text-align:left; padding:9px 6px; border-bottom:1px solid var(--line)}
+td:last-child,th:last-child{text-align:right; white-space:nowrap; font-weight:600}
+th{color:var(--muted); font-size:14px; font-weight:600}
+footer.wrap{padding:22px 16px 36px; color:var(--muted); font-size:15px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="sign"><div class="wrap"><div class="plate">
+  <h1 class="f"><a href="#inicio">Paris</a></h1>
+</div></div></header>
+<nav aria-label="Menu"><div class="wrap"><div class="menu" id="menu"></div></div></nav>
+<main class="wrap" id="app"></main>
+<footer class="wrap">Os horários e os preços mudam. Confirme nos sites oficiais de cada local.</footer>
+
+<script>
+var DAYS=[
+{n:1,wd:"ter",d:8,title:"Chegada e jantar em família",c:"#FFCE00",o:"#1B2433",stops:[
+ {p:"12:25",t:"Voo de Lisboa para Paris",x:"Partida de Lisboa às 12:25, com chegada ao aeroporto Charles de Gaulle (CDG) às 16:00.",q:"Aéroport Paris-Charles de Gaulle"},
+ {p:"Tarde",t:"Busca no aeroporto",x:"Vão buscá-los quando chegarem."},
+ {p:"Noite",t:"Jantar em casa de um familiar",x:"Jantar em família e descanso depois da viagem."},
+ {p:"Noite",t:"Dormir em Meaux (cidade a cerca de 45 km a leste de Paris)",x:"Ficam em Meaux nas noites de 8 e 9.",q:"Meaux France"}]},
+{n:2,wd:"qua",d:9,title:"Disney, parque principal",c:"#0055C8",o:"#FFFFFF",stops:[
+ {p:"Manhã",t:"De Meaux à Disney",x:"Não consegui verificar uma ligação direta, por isso confirme o trajeto na app de transportes ou no Google Maps.",q:"Disneyland Paris"},
+ {p:"Dia todo",t:"Disneyland Park (o parque principal, com o castelo)",x:"Veja horários, atrações e bilhetes no site ou na app oficial.",q:"Disneyland Park Paris"},
+ {p:"Noite",t:"Regresso a Meaux",x:"Confirme a hora do último transporte antes de planear o jantar."}]},
+{n:3,wd:"qui",d:10,title:"Disney e ida para Paris",c:"#BB4D98",o:"#FFFFFF",stops:[
+ {p:"Manhã",t:"Fim da estadia em Meaux",x:"Faça o check-out e decida se leva as malas para a Disney.",tr:"De Meaux a Paris: comboio Transilien P até Paris-Est, cerca de 25 a 40 min, com partidas a cada 20 min. O bilhete é o tarifário único da região (2,55 €)."},
+ {p:"Dia todo",t:"Walt Disney Studios Park (o segundo parque, de cinema e animação)",x:"Veja horários e bilhetes no site ou na app oficial.",q:"Walt Disney Studios Park"},
+ {p:"Fim da tarde",t:"Da Disney a Paris",x:"Siga para o Airbnb em Montmartre.",tr:"RER A da estação da Disney ao centro de Paris, cerca de 40 min (confirme). Depois linha 12 do metro até Jules Joffrin."},
+ {p:"Noite",t:"Check-in no Airbnb (Montmartre, estação Jules Joffrin)",x:"Deixe as malas e descanse um pouco.",q:"Jules Joffrin metro Paris"},
+ {p:"Noite",t:"Jantar no Bouillon Pigalle (restaurante popular de comida francesa)",x:"Abre todos os dias, das 12h às 24h. Costuma ter fila e sai por volta de 20 € por pessoa.",q:"Bouillon Pigalle"}]},
+{n:4,wd:"sex",d:11,title:"Norte, Les Halles, Saint-Germain e Eiffel",c:"#DE8B53",o:"#1B2433",stops:[
+ {p:"10h",t:"Barkers and Brothers (loja de acessórios para cães, em Montmartre), opcional",x:"8 rue Androuet, perto de Abbesses, a uns 15 min a pé do Airbnb. Não confirmei o horário.",q:"Barkers and Brothers 8 rue Androuet Paris"},
+ {p:"10h30",t:"Guerrisol (loja de roupa em segunda mão, a preços muito baixos)",x:"Em Barbès, a uns 15 min a pé. Não confirmei o horário.",q:"Guerrisol Barbès Paris"},
+ {p:"11h15",t:"Libreria Botanica (livraria e restaurante, no bairro de La Villette), opcional",x:"9 quai de l’Oise, no 19.º, a norte. Fica fora da rota e acrescenta cerca de 1 h, por isso só entra se saltar o Barkers. Não confirmei o horário.",q:"Libreria Botanica 9 quai de l'Oise Paris",tr:"Metro linha 2, de Barbès a Stalingrad, e uns 10 min a pé até ao canal."},
+ {p:"11h30",t:"Cahier Central (livraria de revistas independentes de moda, arte e fotografia)",x:"26 rue du Château d’Eau, a uns 20 min a pé de Barbès. Não confirmei o horário.",q:"Cahier Central 26 rue du Château d'Eau Paris"},
+ {p:"12h30",t:"Starcow (loja de sneakers e streetwear)",x:"68 rue Saint-Honoré, a uns 35 min a pé. Abre de terça a sábado, das 11h às 19h30.",q:"Starcow 68 rue Saint-Honoré Paris"},
+ {p:"12h45",t:"Kiliwatch (brechó vintage de roupa e acessórios), opcional",x:"Na rue Tiquetonne, perto de Étienne Marcel, a uns 10 min a pé. Não verifiquei o horário.",q:"Kiliwatch Paris rue Tiquetonne"},
+ {p:"12h55",t:"HEMA (loja holandesa de casa, papelaria e artigos baratos do dia a dia), opcional",x:"120 rue Rambuteau, a uns 5 min a pé do Kiliwatch. Abre até às 20h30, segundo fontes não oficiais, por isso confirme.",q:"HEMA 120 rue Rambuteau Paris"},
+ {p:"13h",t:"Free’P’Star (brechó vintage)",x:"51 rue Saint-Denis, a poucos passos. Abre das 10h às 20h.",q:"Free'P'Star 51 rue Saint-Denis Paris"},
+ {p:"13h10",t:"Uniqlo Rivoli (loja japonesa de roupa básica, na Samaritaine), opcional",x:"Na rue de Rivoli, a uns 10 min a pé da Free’P’Star. Tem uma zona de livros de arte escolhidos por livrarias locais. Acrescenta uns 20 min, e não confirmei o horário.",q:"Uniqlo Rivoli Paris Samaritaine"},
+ {p:"13h30",t:"Almoço no Bistrot Vivienne (bistrô clássico na Galerie Vivienne, uma passagem coberta do século XIX)",x:"4 rue des Petits-Champs, a uns 15 min a pé. Não confirmei o horário. Alternativa verificada: Petit Bouillon Pharamond (restaurante popular em Les Halles, sem reservas, aberto todos os dias a partir das 11h45).",q:"Bistrot Vivienne 4 rue des Petits-Champs Paris"},
+ {p:"14h15",t:"Bourse de Commerce – Pinault Collection (museu de arte contemporânea numa antiga bolsa de comércio), opcional",x:"2 rue de Viarmes. 15 €, com reserva obrigatória. Abre das 11h às 19h, às sextas até às 21h, e fecha às terças. Até 18 de janeiro tem uma exposição de fotografia da coleção. Se o dia apertar, dá para ir à noite.",q:"Bourse de Commerce Pinault Collection"},
+ {p:"15h",t:"Le Plac’Art Photo (livraria-galeria de fotografia japonesa)",x:"12 rue de l’Éperon, perto de Odéon, a uns 30 min a pé. Abre de segunda a sábado, das 13h às 20h.",q:"Le Plac'Art Photo 12 rue de l'Éperon Paris"},
+ {p:"15h20",t:"Galerie Kamel Mennour (galeria de arte contemporânea), opcional",x:"Em Saint-Germain, na zona da rue Saint-André des Arts, a uns 10 min a pé do Le Plac’Art Photo. Não verifiquei o horário.",q:"Galerie Kamel Mennour Paris"},
+ {p:"15h40",t:"Citypharma (farmácia de cosméticos a preços baixos)",x:"Em Saint-Germain, a poucos passos. Abre das 8h30 às 21h, segundo o seu horário.",q:"Citypharma Paris Saint-Germain"},
+ {p:"15h55",t:"Uniqlo Saint-Germain (loja japonesa de roupa básica), opcional",x:"No bairro de Saint-Germain, perto da Citypharma. Não confirmei o horário.",q:"Uniqlo Saint-Germain Paris"},
+ {p:"16h10",t:"Les Deux Magots (café histórico)",x:"Pausa para um café, a uns 5 min a pé.",q:"Les Deux Magots Paris"},
+ {p:"16h40",t:"Studio 7L (livraria de arte, moda e fotografia)",x:"A uns 15 min a pé. Abre das 10h30 às 19h, segundo o seu horário.",q:"Studio 7L Paris"},
+ {p:"17h15",t:"Jeu de Paume (centro de fotografia e imagem, nas Tuileries), opcional",x:"1 place de la Concorde. Cerca de 14 €. Abre das 11h às 19h e fecha às segundas. Tem livraria e café. Estão em cartaz Parallax, de Stan Douglas, e, a partir de 4 de dezembro, Stanley Greene.",q:"Jeu de Paume Paris"},
+ {p:"18h15",t:"Musée de l’Orangerie (museu com os Nenúfares de Monet)",x:"12,50 €. Fecha às terças. Às sextas há tarifa noturna, por isso confirme até que horas abre.",q:"Musée de l’Orangerie"},
+ {p:"19h15",t:"Mercados de Natal das Tuileries e dos Champs-Élysées (chalés de comida e artesanato)",x:"O das Tuileries tem entrada gratuita. O dos Champs-Élysées fica na parte baixa da avenida, perto da Concorde.",q:"Marché de Noël Jardin des Tuileries"},
+ {p:"20h",t:"Champs-Élysées e Arco do Triunfo (avenida famosa e monumento no topo)",x:"Passada rápida, a subir a avenida a pé com as luzes de Natal.",q:"Arc de Triomphe"},
+ {p:"21h",t:"Torre Eiffel à noite (passada rápida)",x:"Do Arco ao Trocadéro são uns 20 min a pé. A torre brilha a cada hora.",q:"Tour Eiffel"},
+ {p:"21h30",t:"Palais de Tokyo, só a livraria (centro de arte contemporânea), opcional",x:"Só se ainda estiver aberta. Os horários variam entre fontes.",q:"Palais de Tokyo"},
+ {p:"22h",t:"Jantar tardio no Bouillon Chartier (restaurante popular histórico, sem reservas)",x:"Abre das 11h30 às 24h.",q:"Bouillon Chartier Grands Boulevards",tr:"Metro linha 9, de Iéna a Grands Boulevards, e depois metro de volta a Montmartre."}]},
+{n:5,wd:"sáb",d:12,title:"Puces, Oberkampf e Marais",c:"#6ECA97",o:"#1B2433",stops:[
+ {p:"9h30",t:"Puces de Saint-Ouen (grande mercado de pulgas e antiguidades)",x:"Abre ao sábado das 9h às 18h. Fica a uns 35 min a pé do Airbnb. Vá cedo.",q:"Marché aux Puces de Saint-Ouen"},
+ {p:"12h15",t:"Caphette (café de especialidade, em Oberkampf)",x:"3 rue Neuve Popincourt, no 11.º. Não confirmei o horário.",q:"Caphette 3 rue Neuve Popincourt Paris",tr:"Metro dos Puces até Oberkampf, com troca de linha. Confirme o percurso no Google Maps."},
+ {p:"12h45",t:"Almoço no Kapé (café filipino, com brunch e doces de ube) ou no Au Chat Noir (restaurante)",x:"O Kapé fica na 17 rue de Malte e abre de quarta a domingo, até às 17h30 ou 18h. O Au Chat Noir fica na 76 rue Jean-Pierre Timbaud. Não confirmei o horário do segundo.",q:"Kapé 17 rue de Malte Paris"},
+ {p:"13h30",t:"Violette and Co (livraria-café feminista e LGBT+)",x:"52 rue Jean-Pierre Timbaud, na mesma rua do Au Chat Noir. Sábado, das 10h30 às 19h30 (horário de 2023, confirme).",q:"Violette and Co 52 rue Jean-Pierre Timbaud Paris"},
+ {p:"14h10",t:"OFR (livraria-galeria de arte, moda e revistas)",x:"20 rue Dupetit-Thouars, a uns 25 min a pé. Abre de segunda a sábado, das 10h às 20h.",q:"OFR librairie 20 rue Dupetit-Thouars Paris"},
+ {p:"14h40",t:"Chez Alain Miam Miam (banca de sanduíches e galettes no Marché des Enfants Rouges), lanche opcional",x:"Abre das 9h às 17h. Fica a poucos passos.",q:"Marché des Enfants Rouges"},
+ {p:"15h",t:"Librairie Yvon Lambert (livraria de arte contemporânea e fotografia)",x:"14 rue des Filles du Calvaire. Abre das 10h às 19h, com variações ao fim de semana. Confirme.",q:"Librairie Yvon Lambert 14 rue des Filles du Calvaire Paris"},
+ {p:"15h25",t:"Galerie Thaddaeus Ropac (galeria de arte contemporânea)",x:"7 rue Debelleyme. Abre de terça a sábado, das 10h às 19h. Entrada gratuita.",q:"Galerie Thaddaeus Ropac Paris Marais"},
+ {p:"15h35",t:"Galerie Perrotin (galeria de arte contemporânea), opcional",x:"Na rue de Turenne, no Marais, a uns 5 min a pé da Ropac. Não verifiquei o horário.",q:"Galerie Perrotin Paris rue de Turenne"},
+ {p:"15h45",t:"David Zwirner (galeria de arte contemporânea) e Marimekko (loja finlandesa de estampados e design)",x:"Lado a lado, nos números 108 e 120 da rue Vieille du Temple. Fecham às 19h.",q:"David Zwirner Paris 108 rue Vieille du Temple"},
+ {p:"16h20",t:"Fondation Henri Cartier-Bresson (museu de fotografia)",x:"79 rue des Archives. 10 €. Abre das 11h às 19h, com última entrada 40 min antes.",q:"Fondation Henri Cartier-Bresson"},
+ {p:"17h15",t:"Musée Picasso (museu com a maior coleção de obras de Picasso)",x:"16 €. Fecha às 18h e a última entrada é às 17h15, por isso a visita fica curta.",q:"Musée Picasso Paris"},
+ {p:"18h10",t:"Dover Street Market Paris (concept store de moda de vanguarda, com café)",x:"35-37 rue des Francs-Bourgeois. Abre de segunda a sábado, das 11h às 19h.",q:"Dover Street Market Paris"},
+ {p:"18h25",t:"Uniqlo Le Marais (loja japonesa de roupa básica), opcional",x:"39 rue des Francs-Bourgeois, ao lado do Dover Street Market. Abre até às 20h. O horário vem de fontes não oficiais, por isso confirme.",q:"Uniqlo Le Marais 39 rue des Francs-Bourgeois Paris"},
+ {p:"18h40",t:"Les Mots à la Bouche (livraria LGBT+)",x:"Na rue Sainte-Croix-de-la-Bretonnerie. Abre até às 19h30, segundo o seu horário. Veja se consegue chegar a tempo.",q:"Les Mots à la Bouche Paris"},
+ {p:"19h",t:"Fleux (concept store de decoração e design)",x:"Na mesma rua. Abre até às 21h.",q:"Fleux Paris Marais"},
+ {p:"19h35",t:"Merci (concept store de moda, casa e design, com café-livraria)",x:"111 boulevard Beaumarchais. Abre até às 20h ao sábado.",q:"Merci Paris 111 boulevard Beaumarchais"},
+ {p:"20h30",t:"Jantar no Mangez et Cassez-vous (hambúrgueres baratos)",x:"179 rue du Faubourg Saint-Antoine, no 11.º, a uns 25 min a pé do Merci. Alternativas: Petit Bouillon Pharamond (em Les Halles) ou C Beyrouth (libanês, morada por confirmar).",q:"Mangez et Cassez-vous 179 rue du Faubourg Saint-Antoine Paris"}]},
+{n:6,wd:"dom",d:13,title:"Quartier Latin e voo para Lisboa",c:"#007852",o:"#FFFFFF",stops:[
+ {p:"9h",t:"Check-out e ida para o Quartier Latin",x:"Leve as malas. Hoje o roteiro termina no aeroporto.",tr:"Metro de Jules Joffrin até Place Monge, com troca de linha. Confirme o percurso no Google Maps."},
+ {p:"9h30",t:"Marché Monge (mercado de rua de comida) e Au P’tit Grec (crepes ao estilo grego), opcional",x:"O mercado abre ao domingo das 7h às 14h30. O Au P’tit Grec abre das 9h30 às 2h. Confirme a morada no mapa.",q:"Marché Monge Paris"},
+ {p:"10h15",t:"Au Petit Bar (para um lanche rápido), opcional",x:"57 boulevard Saint-Marcel, no 13.º, a uns 20 min a pé de Monge. Fica fora da rota, por isso só entra se houver tempo. Não confirmei o horário.",q:"Au Petit Bar 57 boulevard Saint-Marcel Paris"},
+ {p:"11h",t:"Shakespeare and Company (livraria histórica de livros em inglês)",x:"37 rue de la Bûcherie, em frente a Notre-Dame. Abre todos os dias, das 10h às 23h.",q:"Shakespeare and Company Paris"},
+ {p:"12h",t:"Mercado de Natal de Notre-Dame (no Square René Viviani, o jardim ao lado da catedral) e Notre-Dame (catedral)",x:"O mercado fica até 27 de dezembro. A entrada em Notre-Dame é gratuita, mas confirme se precisa de horário.",q:"Square René Viviani Paris"},
+ {p:"13h",t:"Abbey Bookshop (livraria de livros em inglês, no Quartier Latin), só se o tempo deixar",x:"Ao domingo só abre às 13h. Vale a pena se saírem para o aeroporto por volta das 14h.",q:"Abbey Bookshop Paris"},
+ {p:"13h30",t:"Ida para o aeroporto",x:"Saída por volta das 13h30, para chegar ao CDG com folga.",tr:"RER B de Saint-Michel–Notre-Dame direto ao aeroporto, cerca de 40 min (confirme). Bilhete de aeroporto: 14 €.",q:"Aéroport Paris-Charles de Gaulle"},
+ {p:"15:50",t:"Voo de Paris para Lisboa",x:"Partida do CDG às 15:50, com chegada a Lisboa às 17:30."}]}
+];
+
+var PAGES={
+ reservas:{icon:"🎟",title:"Reservas e bilhetes",intro:"Marque aqui o que já reservou. Os links levam aos sites oficiais.",check:1,groups:[{g:"",i:[
+  {t:"Disney (parques)",x:"Dias 9 e 10. Bilhetes dos dois parques.",u:"https://www.disneylandparis.com",l:"Site oficial"},
+  {t:"Musée de l’Orangerie (museu com os Nenúfares de Monet)",x:"Dia 11, sexta. 12,50 €, com horário marcado. Fecha às terças.",u:"https://www.musee-orangerie.fr",l:"Site oficial"},
+  {t:"Bourse de Commerce (museu de arte contemporânea)",x:"Dia 11, opcional. 15 €, reserva obrigatória. Fecha às terças.",u:"https://www.pinaultcollection.com",l:"Site oficial"},
+  {t:"Jeu de Paume (centro de fotografia)",x:"Dia 11, opcional. Cerca de 14 €. Fecha às segundas.",u:"https://jeudepaume.org",l:"Site oficial"},
+  {t:"Fondation Henri Cartier-Bresson (museu de fotografia)",x:"Dia 12, sábado. 10 €. Fecha às segundas.",u:"https://www.henricartierbresson.org",l:"Site oficial"},
+  {t:"Musée Picasso (museu dedicado a Picasso)",x:"Dia 12, sábado. 16 €. Fecha às segundas.",u:"https://www.museepicassoparis.fr",l:"Site oficial"},
+  {t:"Notre-Dame (catedral)",x:"Dia 13. Confirme se precisa de horário marcado."},
+  {t:"Passe de transportes",x:"Veja as opções na capa. Confirme se o passe cobre o aeroporto no dia 13."}]}]},
+ comer:{icon:"🥐",title:"Onde comer",intro:"Restaurantes e cafés do roteiro. Confirme horários e dias de abertura.",check:0,groups:[
+  {g:"No roteiro",i:[
+   {t:"Bouillon Pigalle (restaurante popular de comida francesa)",x:"Dia 10, jantar. Abre todos os dias, das 12h às 24h.",q:"Bouillon Pigalle"},
+   {t:"Libreria Botanica (livraria e restaurante, em La Villette)",x:"Dia 11, opcional. 9 quai de l’Oise, no 19.º.",q:"Libreria Botanica 9 quai de l'Oise Paris"},
+   {t:"Bistrot Vivienne (bistrô clássico na Galerie Vivienne)",x:"Dia 11, almoço. 4 rue des Petits-Champs, no 2.º.",q:"Bistrot Vivienne 4 rue des Petits-Champs Paris"},
+   {t:"Les Deux Magots (café histórico de Saint-Germain)",x:"Dia 11, café.",q:"Les Deux Magots Paris"},
+   {t:"Bouillon Chartier (restaurante popular histórico)",x:"Dia 11, jantar tardio. Sem reservas, das 11h30 às 24h.",q:"Bouillon Chartier Grands Boulevards"},
+   {t:"Caphette (café de especialidade)",x:"Dia 12. 3 rue Neuve Popincourt, no 11.º.",q:"Caphette 3 rue Neuve Popincourt Paris"},
+   {t:"Kapé (café filipino) ou Au Chat Noir (restaurante)",x:"Dia 12, almoço. O Au Chat Noir fica na 76 rue Jean-Pierre Timbaud, no 11.º.",q:"Au Chat Noir 76 rue Jean-Pierre Timbaud Paris"},
+   {t:"Chez Alain Miam Miam (banca de sanduíches e galettes no mercado)",x:"Dia 12, lanche opcional. Abre das 9h às 17h.",q:"Marché des Enfants Rouges"},
+   {t:"Mangez et Cassez-vous (hambúrgueres baratos)",x:"Dia 12, jantar. 179 rue du Faubourg Saint-Antoine, no 11.º.",q:"Mangez et Cassez-vous 179 rue du Faubourg Saint-Antoine Paris"},
+   {t:"Au P’tit Grec (crepes ao estilo grego)",x:"Dia 13, opcional. Abre das 9h30 às 2h.",q:"Au P'tit Grec Paris"},
+   {t:"Au Petit Bar (lanche rápido)",x:"Dia 13, opcional. 57 boulevard Saint-Marcel, no 13.º.",q:"Au Petit Bar 57 boulevard Saint-Marcel Paris"}]},
+  {g:"Por encaixar e confirmar",i:[
+   {t:"Petit Bouillon Pharamond (restaurante popular num salão Belle Époque)",x:"Alternativa de almoço ou jantar em Les Halles. Sem reservas, aberto todos os dias a partir das 11h45.",q:"Le Petit Bouillon Pharamond"},
+   {t:"Terres de Café (torrefação e café de especialidade, com loja no Marais)",x:"Sem dia. A loja do Marais fica na rue des Blancs-Manteaux. Confirme o horário.",q:"Terres de Café Blancs-Manteaux Paris"},
+   {t:"C Beyrouth (restaurante libanês)",x:"Sem dia. Não encontrei a morada, confirme.",q:"C Beyrouth Paris"},
+   {t:"La Recyclerie (café e restaurante numa antiga estação, no 18.º)",x:"Para almoço. Perto de Porte de Clignancourt.",q:"La Recyclerie Paris"},
+   {t:"Le Hasard Ludique (café e espaço cultural, no 18.º)",x:"Para almoço. Confirme os dias de abertura.",q:"Le Hasard Ludique Paris"}]}]},
+ lembrancas:{icon:"🛍",title:"Lojas e livrarias",intro:"Lojas, livrarias e mercados do roteiro. Marque o que já visitou.",check:1,groups:[
+  {g:"No roteiro",i:[
+   {t:"Barkers and Brothers (loja para cães, em Montmartre)",x:"Dia 11, opcional.",q:"Barkers and Brothers 8 rue Androuet Paris"},
+   {t:"Guerrisol (roupa em segunda mão)",x:"Dia 11.",q:"Guerrisol Barbès Paris"},
+   {t:"Cahier Central (revistas independentes e livros de arte)",x:"Dia 11.",q:"Cahier Central 26 rue du Château d'Eau Paris"},
+   {t:"Starcow (sneakers e streetwear)",x:"Dia 11.",q:"Starcow 68 rue Saint-Honoré Paris"},
+   {t:"Uniqlo Rivoli (roupa básica japonesa, com livros de arte)",x:"Dia 11, opcional.",q:"Uniqlo Rivoli Paris Samaritaine"},
+   {t:"Free’P’Star (brechó vintage)",x:"Dia 11.",q:"Free'P'Star 51 rue Saint-Denis Paris"},
+   {t:"Kiliwatch (brechó vintage)",x:"Dia 11, opcional.",q:"Kiliwatch Paris rue Tiquetonne"},
+   {t:"HEMA (loja holandesa de casa e papelaria)",x:"Dia 11, opcional.",q:"HEMA 120 rue Rambuteau Paris"},
+   {t:"Le Plac’Art Photo (fotografia japonesa)",x:"Dia 11.",q:"Le Plac'Art Photo 12 rue de l'Éperon Paris"},
+   {t:"Citypharma (farmácia de cosméticos)",x:"Dia 11.",q:"Citypharma Paris Saint-Germain"},
+   {t:"Uniqlo Saint-Germain (roupa básica japonesa)",x:"Dia 11, opcional.",q:"Uniqlo Saint-Germain Paris"},
+   {t:"Studio 7L (livraria de arte e moda)",x:"Dia 11.",q:"Studio 7L Paris"},
+   {t:"Palais de Tokyo, só a livraria (arte contemporânea)",x:"Dia 11, opcional.",q:"Palais de Tokyo"},
+   {t:"Puces de Saint-Ouen (mercado de pulgas e antiguidades)",x:"Dia 12, de manhã.",q:"Marché aux Puces de Saint-Ouen"},
+   {t:"Violette and Co (livraria-café feminista e LGBT+)",x:"Dia 12.",q:"Violette and Co 52 rue Jean-Pierre Timbaud Paris"},
+   {t:"OFR (livraria-galeria de arte e moda)",x:"Dia 12.",q:"OFR librairie 20 rue Dupetit-Thouars Paris"},
+   {t:"Dover Street Market Paris (moda de vanguarda)",x:"Dia 12.",q:"Dover Street Market Paris"},
+   {t:"Uniqlo Le Marais (roupa básica japonesa)",x:"Dia 12, opcional. Ao lado do Dover Street Market.",q:"Uniqlo Le Marais 39 rue des Francs-Bourgeois Paris"},
+   {t:"Marimekko (design finlandês)",x:"Dia 12.",q:"Marimekko Le Marais Paris"},
+   {t:"Librairie Yvon Lambert (livraria de arte contemporânea)",x:"Dia 12.",q:"Librairie Yvon Lambert 14 rue des Filles du Calvaire Paris"},
+   {t:"Les Mots à la Bouche (livraria LGBT+, no Marais)",x:"Dia 12. Fecha às 19h30, por isso veja se consegue chegar a tempo.",q:"Les Mots à la Bouche Paris"},
+   {t:"Merci (concept store de moda, casa e design)",x:"Dia 12.",q:"Merci Paris 111 boulevard Beaumarchais"},
+   {t:"Fleux (concept store de decoração)",x:"Dia 12.",q:"Fleux Paris Marais"},
+   {t:"Shakespeare and Company (livraria em inglês)",x:"Dia 13.",q:"Shakespeare and Company Paris"},
+   {t:"Abbey Bookshop (livros em inglês)",x:"Dia 13, só se o tempo deixar. Ao domingo abre às 13h.",q:"Abbey Bookshop Paris"}]},
+  {g:"Por encaixar e confirmar",i:[
+   {t:"Maison Pompidou (espaço provisório do Centro Pompidou)",x:"Ficou de fora. Não sei se tem loja.",q:"Maison Pompidou Rue Rambuteau Paris"},
+   {t:"Twojeys (marca espanhola de joias e roupa)",x:"Não encontrei uma loja permanente em Paris. Veja o site ou o Instagram da marca.",q:"Twojeys Paris"}]}]}
+};
+var EXTRAS=["reservas","comer","lembrancas"];
+
+var KEY="paris-feitos", feitos={};
+try{feitos=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(e){feitos={}}
+function guardar(){try{localStorage.setItem(KEY,JSON.stringify(feitos))}catch(e){}}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+function maps(q){return "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q)}
+function style(d){return 'style="--c:'+d.c+';--o:'+d.o+'"'}
+
+var menu=document.getElementById("menu"), app=document.getElementById("app");
+menu.innerHTML=DAYS.map(function(d){return '<a class="mi" href="#dia-'+d.n+'" data-r="dia-'+d.n+'" '+style(d)+'><span class="dot">'+d.d+'/12</span>'+d.wd+'</a>'}).join("");
+
+function rota(){
+  var h=location.hash.replace("#","");
+  if(/^dia-[1-6]$/.test(h)||PAGES[h]) return h;
+  var t=new Date();
+  return "inicio";
+}
+
+function capa(){
+  var h='<h3 class="sec f" style="margin-top:0">Guias</h3>';
+  EXTRAS.forEach(function(k){
+    var p=PAGES[k];
+    h+='<a class="cl" href="#'+k+'" style="--c:#4F7FD8"><span class="dot" style="background:var(--enamel);color:#fff">'+p.icon+'</span><span><b>'+esc(p.title)+'</b></span></a>';
+  });
+  h+='<h3 class="sec f">Metro e bilhetes</h3>'
+  +'<details open><summary>Preços de 2026</summary><div class="tw"><table><thead><tr><th>Bilhete</th><th>Preço</th></tr></thead><tbody>'
+  +'<tr><td>Metro, RER e comboios</td><td>2,55 €</td></tr>'
+  +'<tr><td>Autocarro e elétrico</td><td>2,05 €</td></tr>'
+  +'<tr><td>Passe diário Navigo Jour</td><td>12,30 €</td></tr>'
+  +'<tr><td>Passe semanal Navigo Semaine</td><td>32,40 €</td></tr>'
+  +'<tr><td>Aeroportos (CDG e Orly)</td><td>14 €</td></tr>'
+  +'</tbody></table></div></details>'
+  +'<details><summary>O que cada bilhete permite</summary><ul>'
+  +'<li>O bilhete de 2,55 € permite usar o metro e fazer correspondências com outras linhas de metro e RER durante 2 horas, sem sair da rede.</li>'
+  +'<li>Não pode usar esse mesmo bilhete para continuar a viagem num autocarro.</li>'
+  +'<li>O passe diário permite viagens ilimitadas durante o dia, mas não inclui os aeroportos.</li>'
+  +'<li>O passe semanal funciona de segunda-feira a domingo, não durante sete dias consecutivos.</li></ul></details>'
+  +'<details><summary>Como comprar na aplicação</summary><p>Recomendo a aplicação oficial Île-de-France Mobilités.</p><ol>'
+  +'<li>Instale a aplicação.</li>'
+  +'<li>Entre na secção de bilhetes (Tickets).</li>'
+  +'<li>Escolha o bilhete pretendido.</li>'
+  +'<li>Compre e guarde no iPhone.</li>'
+  +'<li>Na estação, aproxime o telemóvel do leitor de validação.</li></ol></details>'
+  +'<details><summary>Estação do Airbnb</summary><p>Jules Joffrin, linha 12 do metro, em Montmartre. Nas indicações do roteiro, só aparece transporte quando o trajeto a pé passa de 40 min.</p></details>'
+  +'<h3 class="sec f">Antes de ir</h3>'
+  +'<details><summary>Clima em dezembro</summary><p>Faz frio e há muita humidade. Anoitece por volta das 17h, por isso deixe os passeios ao ar livre para o início do dia. Leve casaco quente, gorro e sapatos confortáveis e impermeáveis.</p></details>'
+  +'<details><summary>Dias de fecho</summary><p>Orangerie, Palais de Tokyo e Bourse de Commerce fecham às terças. Os museus Picasso e Cartier-Bresson e o Jeu de Paume fecham às segundas. As galerias Ropac e Zwirner fecham ao domingo e à segunda. O roteiro já respeita isto, mas confirme antes de sair.</p></details>'
+  +'<details><summary>Cuidados</summary><p>Nos locais turísticos e no metro, mantenha a mala fechada. Os carteiristas são comuns.</p></details>';
+  return h;
+}
+
+function dia(n){
+  var d=DAYS[n-1], h='<div class="head" '+style(d)+'><span class="dot">'+d.n+'</span><h2 class="f"><small>'+d.wd+', '+d.d+' de dezembro</small>'+esc(d.title)+'</h2></div><ol class="stops">';
+  d.stops.forEach(function(s,i){
+    var id="d"+d.n+"s"+i;
+    if(s.g) h+='<li class="grp f">'+esc(s.g)+'</li>';
+    h+='<li class="stop'+(feitos[id]?" done":"")+'"><span class="pin" aria-hidden="true"></span><div class="card"><p class="when">'+esc(s.p)+'</p><h3>'+esc(s.t)+'</h3><p>'+esc(s.x)+'</p>'+(s.tr?'<p class="tr">Transporte: '+esc(s.tr)+'</p>':'')+'<div class="row">'
+      +(s.q?'<a class="lk" target="_blank" rel="noopener" href="'+maps(s.q)+'">Ver no mapa</a>':'<span></span>')
+      +'<label class="check"><input type="checkbox" data-id="'+id+'"'+(feitos[id]?" checked":"")+'> Feito</label></div></div></li>';
+  });
+  h+='</ol><div class="pn"><a class="'+(n>1?"":"off")+'" href="#dia-'+(n-1)+'">Dia anterior</a><a class="'+(n<6?"":"off")+'" href="#dia-'+(n+1)+'">Dia seguinte</a></div>';
+  return h;
+}
+
+function pagina(k){
+  var p=PAGES[k], c=0, h='<div class="head"><span class="dot" style="background:var(--enamel);color:#fff">'+p.icon+'</span><h2 class="f">'+esc(p.title)+'</h2></div><p class="intro">'+esc(p.intro)+'</p>';
+  p.groups.forEach(function(g){
+    if(g.g) h+='<h3 class="sec f">'+esc(g.g)+'</h3>';
+    h+='<ul class="list">';
+    g.i.forEach(function(it){
+      var id=k+c++;
+      h+='<li class="'+(feitos[id]?"done":"")+'"><div class="card"><h3>'+esc(it.t)+'</h3><p>'+esc(it.x)+'</p><div class="row">'
+        +(it.u?'<a class="lk" target="_blank" rel="noopener" href="'+it.u+'">'+esc(it.l)+'</a>':it.q?'<a class="lk" target="_blank" rel="noopener" href="'+maps(it.q)+'">Ver no mapa</a>':'<span></span>')
+        +(p.check?'<label class="check"><input type="checkbox" data-id="'+id+'"'+(feitos[id]?" checked":"")+'> '+(k==="reservas"?"Reservado":"Comprado")+'</label>':'')
+        +'</div></div></li>';
+    });
+    h+='</ul>';
+  });
+  return h;
+}
+
+function mostrar(){
+  var r=rota(), m=/^dia-(\d)$/.exec(r);
+  document.documentElement.style.setProperty("--accent", m?DAYS[m[1]-1].c:"#4F7FD8");
+  app.innerHTML = m?dia(+m[1]) : PAGES[r]?pagina(r) : capa();
+  Array.prototype.forEach.call(menu.children,function(a){
+    if(a.dataset.r===r){a.setAttribute("aria-current","page"); try{a.scrollIntoView({inline:"center",block:"nearest"})}catch(e){}}
+    else a.removeAttribute("aria-current");
+  });
+  window.scrollTo({top:0});
+}
+app.addEventListener("change",function(e){
+  var c=e.target; if(!c.dataset.id) return;
+  if(c.checked) feitos[c.dataset.id]=1; else delete feitos[c.dataset.id];
+  c.closest("li").classList.toggle("done",c.checked);
+  guardar();
+});
+window.addEventListener("hashchange",mostrar);
+mostrar();
+</script>
+</body>
+</html>
